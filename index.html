@@ -36,7 +36,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap&amp;subset=vietnamese" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 
   <!-- Set theme + language before first paint to avoid a flash -->
   <script>
@@ -64,7 +64,7 @@
     "address": { "@type": "PostalAddress", "addressLocality": "Da Nang", "addressCountry": "VN" },
     "worksFor": { "@type": "Organization", "name": "DAC Data Technology Vietnam" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Danang University of Science and Technology" },
-    "knowsAbout": ["Python", "SQL", "BigQuery", "Google Cloud Platform", "ETL", "Cloud Run", "Vertex AI"],
+    "knowsAbout": ["Python", "SQL", "BigQuery", "Google Cloud Platform", "ETL", "Cloud Run", "Vertex AI", "Gemini", "MCP"],
     "sameAs": ["https://www.linkedin.com/in/minh-tri-vo-7000a2285/", "https://github.com/trivodac"]
   }
   </script>
@@ -226,11 +226,11 @@
           <p class="tile-desc" data-i18n="impact.ciDesc">CI for a <strong>17,000+</strong> test suite, sped up with parallel sharding.</p>
         </li>
         <li class="tile tile-stat reveal">
-          <p class="tile-big"><span class="count" data-to="840">840</span>+</p>
+          <p class="tile-big"><span class="count" data-to="1000" data-sep="1">1,000</span>+</p>
           <p class="tile-desc" data-i18n="impact.prs">merged pull requests</p>
         </li>
         <li class="tile tile-stat reveal">
-          <p class="tile-big"><span class="count" data-to="1700" data-sep="1">1,700</span>+</p>
+          <p class="tile-big"><span class="count" data-to="2700" data-sep="1">2,700</span>+</p>
           <p class="tile-desc" data-i18n="impact.commits">commits</p>
         </li>
         <li class="tile tile-stat reveal">
@@ -298,8 +298,8 @@
         <li class="project project-wide reveal">
           <p class="project-idx mono">p.01</p>
           <h3 data-i18n="p1.title">AI-driven ad-operations workflow platform</h3>
-          <p class="project-client mono" data-i18n="p1.client">Japanese advertising agency · for a major automotive brand</p>
-          <p data-i18n="p1.desc">An orchestrator with a multi-lane pipeline. Long-running work runs on Cloud Run and Cloud Tasks with run locks. Files are ingested from Box and GCS into Cloud SQL, failures alert in Microsoft Teams, and CI runs in parallel shards.</p>
+          <p class="project-client mono" data-i18n="p1.client">Japanese client · automotive industry</p>
+          <p data-i18n="p1.desc">An orchestrator with a multi-lane pipeline. It chains many AI-agent steps; long-running work runs on Cloud Run and Cloud Tasks with run locks. Files are ingested from Box and GCS into Cloud SQL, failures alert in Microsoft Teams, and CI runs in parallel shards.</p>
           <ul class="tags"><li>Cloud Run</li><li>Cloud Tasks</li><li>Cloud SQL</li><li>Box API</li><li>GCS</li><li>Teams alerts</li><li>CI sharding</li></ul>
         </li>
         <li class="project reveal">
@@ -311,21 +311,40 @@
         </li>
         <li class="project reveal">
           <p class="project-idx mono">p.03</p>
-          <h3 data-i18n="p3.title">Material Database Tool</h3>
+          <h3 data-i18n="p6.title">Buyer-journey analysis with grounded AI commentary</h3>
+          <p class="project-flow mono" aria-label="BigQuery to Gemini to PowerPoint">BigQuery <span>→</span> Gemini <span>→</span> PPTX</p>
+          <p data-i18n="p6.desc">Combines sales, web-analytics and TV-ad data to chart customer journeys. Gemini writes the commentary, and a claim checker tests every statement against the data, so the deck stays a draft until all warnings are resolved.</p>
+          <ul class="tags"><li>BigQuery</li><li>Gemini</li><li>Structured output</li><li>python-pptx</li><li>CLI</li></ul>
+        </li>
+        <li class="project reveal">
+          <p class="project-idx mono">p.04</p>
+          <h3 data-i18n="p7.title">One-click market briefing deck</h3>
+          <p data-i18n="p7.desc">Gathers public news and market signals, then Gemini with Google Search grounding drafts a short briefing deck. Users edit it inline and export a template-based PPTX with an overflow check.</p>
+          <ul class="tags"><li>Vertex AI</li><li>Grounding</li><li>Pydantic</li><li>PPTX</li><li>Cloud Run</li></ul>
+        </li>
+        <li class="project reveal">
+          <p class="project-idx mono">p.05</p>
+          <h3 data-i18n="p8.title">AI budget re-allocation</h3>
+          <p data-i18n="p8.desc">Compares ad-budget performance against KPI targets. Gemini proposes a re-allocation, and users review the before and after before it is saved.</p>
+          <ul class="tags"><li>Gemini</li><li>Structured JSON</li><li>Flask</li><li>Cloud Run</li></ul>
+        </li>
+        <li class="project reveal">
+          <p class="project-idx mono">p.06</p>
+          <h3 data-i18n="p3.title">Ad-submission sheet generator</h3>
           <p data-i18n="p3.desc">Generates upload sheets for <strong>30+</strong> ad-platform formats, with validators, an API gateway with API keys, and API-quota metering and caching.</p>
           <ul class="tags"><li>Flask</li><li>REST API</li><li>API keys</li><li>Caching</li><li>Validation</li></ul>
         </li>
         <li class="project reveal">
-          <p class="project-idx mono">p.04</p>
-          <h3 data-i18n="p4.title">Business planning studio, FY27–FY30</h3>
+          <p class="project-idx mono">p.07</p>
+          <h3 data-i18n="p4.title">Multi-year business planning app</h3>
           <p data-i18n="p4.desc">Built from scratch: a Flask + Node engine, golden tests with 100% core coverage, an approval workflow, an audit log and AI explanations.</p>
           <ul class="tags"><li>Flask</li><li>Node</li><li>Golden tests</li><li>Audit log</li><li>LLM</li></ul>
         </li>
-        <li class="project reveal">
-          <p class="project-idx mono">p.05</p>
+        <li class="project project-wide reveal">
+          <p class="project-idx mono">p.08</p>
           <h3 data-i18n="p5.title">AI agent tooling</h3>
-          <p data-i18n="p5.desc">MCP servers for Box and Backlog, plus Claude Code skills that help the team with estimation and code review.</p>
-          <ul class="tags"><li>MCP</li><li>Box</li><li>Backlog</li><li>Claude Code</li></ul>
+          <p data-i18n="p5.desc">A company-wide library of agents, skills and project knowledge for Claude Code, Copilot and Codex, plus MCP servers for Box and Backlog. My skills cover estimation, code review, repo scaffolding, UI review with Playwright and WCAG checks, and recording demo videos.</p>
+          <ul class="tags"><li>MCP</li><li>Claude Code</li><li>Agent skills</li><li>Playwright</li><li>Box</li><li>Backlog</li></ul>
         </li>
       </ul>
     </section>
@@ -413,6 +432,6 @@
     <a class="mono small" href="#top" data-i18n="footer.top">Back to top ↑</a>
   </footer>
 
-  <script src="script.js?v=2" defer></script>
+  <script src="script.js?v=3" defer></script>
 </body>
 </html>
