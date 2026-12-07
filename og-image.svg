@@ -22,7 +22,7 @@
   <g font-family="DejaVu Sans Mono, JetBrains Mono, Menlo, monospace">
     <rect x="80" y="485" width="1040" height="80" rx="16" fill="#11171f" stroke="#233040"/>
     <text x="115" y="535" font-size="26" fill="#fbbf24" font-weight="700">~8× <tspan fill="#9aa8b6" font-weight="400" font-size="20">faster batch</tspan></text>
-    <text x="405" y="535" font-size="26" fill="#fbbf24" font-weight="700">840+ <tspan fill="#9aa8b6" font-weight="400" font-size="20">merged PRs</tspan></text>
+    <text x="405" y="535" font-size="26" fill="#fbbf24" font-weight="700">1,000+ <tspan fill="#9aa8b6" font-weight="400" font-size="20">merged PRs</tspan></text>
     <text x="680" y="535" font-size="26" fill="#fbbf24" font-weight="700">17k+ <tspan fill="#9aa8b6" font-weight="400" font-size="20">tests in CI</tspan></text>
     <text x="945" y="535" font-size="26" fill="#5eead4" font-weight="700">GCP · BQ</text>
   </g>
